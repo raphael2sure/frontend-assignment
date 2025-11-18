@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Funished to your Taste</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <!-- Color theme: blue (accents color) & white (primary color). Text-color: white. Button color: blue to cyan (gradient) -->
+    <header class="bg-blue-600 text-white flex justify-between md:justify-center p-6 gap-6 md:items-center">
+        <h1 class="font-semibold"><span class="text-blue-300 text-4xl">H</span>OME<span class="text-blue-300 text-4xl">.</span></h1>
+        <section id="mobile-nav-container" class="md:hidden">
+            <button id="menu-button" class="p-4">&#9776;</button>
+            <nav id="mobile-nav" class="absolute bg-blue-100 p-4 rounded-md hidden md:hidden">
+                <ul class="flex gap-8 text-md items-center justify-center">
+                    <li class="hover:bg-blue-300 hover:text-gray-500 rounded-md p-2">About Us</li>
+                    <li class="hover:bg-blue-300 hover:text-gray-500 rounded-md p-2">Catalog</li>
+                    <li class="hover:bg-blue-300 hover:text-gray-500 rounded-md p-2">Contact Us</li>
+                </ul>
+            </nav>
+        </section>
+       <!-- Desktop nav -->
+        <nav class="hidden md:flex">
+            <ul class="flex gap-8 text-md items-center justify-center">
+                <li class="hover:bg-blue-300 hover:text-gray-500 rounded-md p-2">About Us</li>
+                <li class="hover:bg-blue-300 hover:text-gray-500 rounded-md p-2">Catalog</li>
+                <li class="hover:bg-blue-300 hover:text-gray-500 rounded-md p-2">Contact Us</li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="bg-[url('https://plus.unsplash.com/premium_photo-1683121203379-ba4d4f27b933?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDF8fGZ1cm5pdHVyZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500')] bg-cover bg-center h-screen flex items-center justify-center bg-fixed">
+        <button class="bg-linear-to-tl from-sky-400 via-sky-200 to-blue-400 uppercase text-2xl fontbold p-3 h-16 rounded-lg hover:cursor-pointer" onclick=studentDetails() id="button">Explore</button>
+    </section>
+    <main>
+        <!-- About -->
+         <section id="about"></section>
+         
+         <!-- Catalog -->
+          <section id="catalog" class="text-center p-12">
+            <h2 class="text-3xl font-semibold underline text-blue-800">Catalog</h2>
+            <section class="grid md:grid-cols-3 gap-4 place-items-center py-4">
+                <section>
+                    <img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTJ8fGZ1cm5pdHVyZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500" alt="A floating shelf">
+                    <p>Floating Shelf</p>
+                </section>
+                <section>
+                    <img src="https://plus.unsplash.com/premium_photo-1683120739323-0a920bdb15a4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzd8fGZ1cm5pdHVyZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500" alt="A green couch with a side lamp">
+                    <p>Couch with side light</p>
+                </section>
+                <section>
+                    <img src="https://plus.unsplash.com/premium_photo-1681980018817-b36ab8848616?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjl8fGZ1cm5pdHVyZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500" alt="Dressing mirror">
+                    <p>Dressing mirror</p>
+                </section>
+                <section>
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZnVybml0dXJlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500" alt="A green couch">
+                    <p>Couch</p>
+                </section>
+                <section>
+                    <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGZ1cm5pdHVyZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500" alt="Cream couch with throw pillows">
+                    <p>Couch with pillows</p>
+                </section>
+                <section>
+                    <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGZ1cm5pdHVyZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500" alt="A brown recliner chair">
+                    <p>Recliner chair</p>
+                </section>
+            </section>
+          </section>
+    </main>
+    <script src="script.js"></script>
+
+    <footer class=text-center py-3 bg- black-40>
+    <p>Best furnitures.@All rights reserved.</p.> 
+    </footer>
+    <section class="bg-blue-60 py-10 text-align"p>
+    <p class="text-2xl font bold">contact us</p>
+<div class="bg-gray-60 py-10 pr 4">
+<p><strong>phone</strong></p>
+<p><strong>Email</strong></p>
+<p><strong>address</strong></p>
+</div>
+    </section>
+</body>
+</html>
